@@ -65,7 +65,6 @@ public/css/*.min.css
 *.iml
 *.tmp
 .DS_Store
-.vscode/
 !.vscode/launch.json
 .vs/
 .eslintcache
@@ -186,3 +185,4 @@ public/locales/*/grafana_old.json
 deployment_tools_config.json
 
 .betterer.cache
+config.bat

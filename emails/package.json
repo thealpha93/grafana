@@ -9,8 +9,8 @@
     "url": "https://github.com/dnnsldr"
   },
   "scripts": {
-    "build": "grunt",
-    "start": "grunt watch"
+    "build": "node init && grunt",
+    "start": "node init && grunt watch"
   },
   "devDependencies": {
     "grunt": "1.0.1",

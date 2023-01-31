@@ -8,9 +8,9 @@
     "url": "http://github.com/grafana/grafana.git"
   },
   "scripts": {
-    "build": "grafana-toolkit plugin:build",
+    "build": "node init && grafana-toolkit plugin:build",
     "test": "grafana-toolkit plugin:test",
-    "dev": "grafana-toolkit plugin:dev",
+    "dev": "node init && grafana-toolkit plugin:dev",
     "watch": "grafana-toolkit plugin:dev --watch"
   },
   "author": "Grafana Labs",
